@@ -38,7 +38,7 @@ export default function Footer({ onNavigate }) {
             <div className="ft-brand-row">
               <span className="ft-badge">ଅ</span>
               <div>
-                <p className="ft-brand-odia">ଓଡ଼ିଆ-ଭାରି ବଢ଼ିଆ</p>
+                <p className="ft-brand-odia">ଓଡ଼ିଆ-Typing ବଢ଼ିଆ</p>
                 <p className="ft-brand-sub">Odia &amp; English Typing Studio</p>
               </div>
             </div>

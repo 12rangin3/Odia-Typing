@@ -28,7 +28,7 @@ export default function Navbar({ activePage, onNavigate }) {
         >
           <span className="nav-brand-badge">ଅ</span>
           <div className="nav-brand-text">
-            <span className="nav-brand-odia">ଓଡ଼ିଆ-ଭାରି ବଢ଼ିଆ</span>
+            <span className="nav-brand-odia">ଓଡ଼ିଆ-Typing ବଢ଼ିଆ</span>
             <span className="nav-brand-sub">Odia &amp; English Typing Studio</span>
           </div>
         </button>
