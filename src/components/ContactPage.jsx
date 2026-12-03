@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import teamPhoto from '../assets/WhatsApp Image 2026-12-01 at 9.15.06 PM.jpeg';
 
 const TARGET_EMAIL = 'edlaswagat@gmail.com';
 
@@ -136,17 +135,85 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Team Showcase Section */}
-      <section className="team-showcase-card" aria-label="Our Team">
-        <div className="team-photo-col">
-          <div className="team-photo-frame">
-            <img
-              src={teamPhoto}
-              alt="The Odia Typing Studio founding team standing together"
-              className="team-photo-img"
-            />
-            <div className="team-photo-overlay">
-              <span className="team-photo-badge">👥 Team ଓଡ଼ିଆ-ଭାରି ବଢ଼ିଆ</span>
+      {/* Brand & Team Showcase Section */}
+      <section className="team-showcase-card" aria-label="Studio Emblem & Team">
+        <div className="team-logo-col">
+          <div className="brand-logo-card">
+            <div className="brand-logo-glow" aria-hidden="true" />
+            <div className="brand-logo-svg-wrap" aria-hidden="true">
+              <svg
+                className="brand-logo-svg"
+                viewBox="0 0 180 180"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <linearGradient id="studioKeyBg" x1="18" y1="14" x2="162" y2="166" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#10b981" />
+                    <stop offset="52%" stopColor="#0d9488" />
+                    <stop offset="100%" stopColor="#4f46e5" />
+                  </linearGradient>
+                  <linearGradient id="studioKeyInner" x1="28" y1="22" x2="152" y2="150" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#064e3b" />
+                    <stop offset="100%" stopColor="#1e1b4b" />
+                  </linearGradient>
+                  <linearGradient id="studioAccentGold" x1="40" y1="40" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stopColor="#a7f3d0" />
+                    <stop offset="55%" stopColor="#ffffff" />
+                    <stop offset="100%" stopColor="#fde68a" />
+                  </linearGradient>
+                </defs>
+
+                {/* Outer soft ring */}
+                <circle cx="90" cy="90" r="82" stroke="rgba(167, 243, 208, 0.25)" strokeWidth="2" strokeDasharray="6 6" />
+
+                {/* 3D Keycap base */}
+                <rect x="24" y="24" width="132" height="132" rx="30" fill="url(#studioKeyBg)" />
+                {/* Keycap inner surface */}
+                <rect x="33" y="30" width="114" height="112" rx="22" fill="url(#studioKeyInner)" stroke="rgba(255,255,255,0.28)" strokeWidth="1.5" />
+
+                {/* Top-left English key hint */}
+                <rect x="43" y="40" width="32" height="22" rx="6" fill="rgba(255,255,255,0.12)" stroke="rgba(167,243,208,0.4)" strokeWidth="1" />
+                <text x="59" y="55" textAnchor="middle" fill="#a7f3d0" fontSize="11.5" fontWeight="800" fontFamily="Inter, sans-serif">
+                  A→ଅ
+                </text>
+
+                {/* Top-right phonetic pulse dots */}
+                <circle cx="122" cy="48" r="3" fill="#34d399" />
+                <circle cx="131" cy="48" r="3" fill="#6ee7b7" opacity="0.7" />
+                <circle cx="140" cy="48" r="3" fill="#a5b4fc" opacity="0.55" />
+
+                {/* Centerpiece Odia character */}
+                <text
+                  x="90"
+                  y="113"
+                  textAnchor="middle"
+                  fill="url(#studioAccentGold)"
+                  fontSize="66"
+                  fontWeight="800"
+                  fontFamily="'Anek Odia', 'Noto Sans Oriya', sans-serif"
+                >
+                  ଅ
+                </text>
+
+                {/* Bottom typing bar indicator */}
+                <rect x="64" y="127" width="52" height="5" rx="2.5" fill="#34d399" opacity="0.85" />
+              </svg>
+            </div>
+
+            <div className="brand-logo-wordmark">
+              <span className="brand-logo-odia">ଓଡ଼ିଆ-ଭାରି ବଢ଼ିଆ</span>
+              <span className="brand-logo-eng">Odia &amp; English Typing Studio</span>
+            </div>
+
+            <div className="brand-logo-chips">
+              <span>🔤 Phonetic</span>
+              <span>⌨️ Virtual Keys</span>
+              <span>⚡ Speed &amp; Game</span>
+            </div>
+
+            <div className="brand-logo-footer">
+              <span className="team-photo-badge">✨ Studio Emblem</span>
               <span className="team-photo-loc">Odisha, India</span>
             </div>
           </div>
